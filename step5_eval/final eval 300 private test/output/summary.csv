@@ -1,0 +1,6 @@
+Tiêu chí,Baseline,SFT,SFT + KTO,Δ KTO vs SFT,Δ KTO vs Baseline
+Relevance,99.33,98.00,97.33,-0.67,-2.00
+Legal Citation,38.33,31.67,31.33,-0.33,-7.00
+Reasoning Accuracy,48.67,51.33,54.33,+3.00,+5.67
+Conclusion Accuracy,45.67,43.67,42.33,-1.33,-3.33
+OVERALL,58.00,56.17,56.33,+0.17,-1.67

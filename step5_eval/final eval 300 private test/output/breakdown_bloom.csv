@@ -1,0 +1,5 @@
+Bloom Level,n,Baseline,SFT,SFT + KTO,Δ KTO vs SFT,Δ KTO vs Baseline
+apply,198,60.23,57.45,57.58,+0.13,-2.65
+understand,43,58.14,46.51,48.84,+2.33,-9.30
+remember,39,48.72,51.28,49.36,-1.92,+0.64
+analyze,20,53.75,73.75,73.75,+0.00,+20.00

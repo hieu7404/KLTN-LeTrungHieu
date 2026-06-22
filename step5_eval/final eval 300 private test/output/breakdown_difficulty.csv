@@ -1,0 +1,3 @@
+Difficulty,n,Baseline,SFT,SFT + KTO,Δ KTO vs SFT,Δ KTO vs Baseline
+hard,166,56.78,55.57,56.33,+0.75,-0.45
+medium,134,59.51,56.90,56.34,-0.56,-3.17

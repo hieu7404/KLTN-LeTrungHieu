@@ -1,0 +1,39 @@
+{
+  "baseline": {
+    "relevance": 98.61111111111111,
+    "legal_citation": 38.888888888888886,
+    "reasoning_accuracy": 39.583333333333336,
+    "conclusion_accuracy": 36.80555555555556,
+    "overall": 53.47222222222222,
+    "n": 144
+  },
+  "sft": {
+    "relevance": 98.61111111111111,
+    "legal_citation": 38.888888888888886,
+    "reasoning_accuracy": 52.083333333333336,
+    "conclusion_accuracy": 43.75,
+    "overall": 58.333333333333336,
+    "n": 144
+  },
+  "sft_kto": {
+    "relevance": 97.91666666666667,
+    "legal_citation": 39.583333333333336,
+    "reasoning_accuracy": 63.19444444444444,
+    "conclusion_accuracy": 51.388888888888886,
+    "overall": 63.020833333333336,
+    "n": 144
+  },
+  "delta_kto_vs_sft": 4.6875,
+  "delta_kto_vs_baseline": 9.548611111111114,
+  "settings": {
+    "precision": "BF16",
+    "do_sample": false,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 1200,
+    "enable_thinking": false,
+    "system_prompt": null,
+    "judge": "gpt-4o-mini",
+    "judge_temp": 0.1
+  },
+  "disclaimer": "Eval Public Test 144 câu + gpt-4o-mini judge. Khác giao thức Private Test VLSP."
+}

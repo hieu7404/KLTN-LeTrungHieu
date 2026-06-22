@@ -1,0 +1,1154 @@
+[
+  {
+    "idx": 0,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn luật chính xác, nhưng lập luận không hoàn chỉnh và không đưa ra kết luận chính xác về quyền gia hạn sử dụng đất của ông A."
+  },
+  {
+    "idx": 1,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng quy định của Luật Bảo hiểm y tế và lập luận không chính xác, dẫn đến kết luận sai về quyền lợi của ông A."
+  },
+  {
+    "idx": 2,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng địa chỉ trụ sở BHXH và không cung cấp thông tin chính xác về quyền lợi và tỷ lệ đóng bảo hiểm xã hội. Hơn nữa, lập luận và kết luận không chính xác về hậu quả pháp lý có thể xảy ra."
+  },
+  {
+    "idx": 3,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề về thủ tục thành lập công ty quản lý quỹ đầu tư chứng khoán, nhưng không trích dẫn đúng các quy định pháp luật hiện hành và lập luận không chính xác về các bước cần thực hiện, dẫn đến kết luận không đúng."
+  },
+  {
+    "idx": 4,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai. Thí sinh đã lặp lại nhiều lần nội dung không cần thiết mà không cung cấp thông tin cụ thể về quy trình xử lý chứng từ điện tử."
+  },
+  {
+    "idx": 5,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và không đưa ra được mức phạt cụ thể cũng như các biện pháp khắc phục hậu quả, dẫn đến kết luận không chính xác."
+  },
+  {
+    "idx": 6,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng các điều khoản cụ thể của pháp luật và lập luận không chính xác, dẫn đến kết luận không đúng về các điều kiện cần thiết cho thương lượng thanh toán."
+  },
+  {
+    "idx": 7,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai về khả năng thực hiện giao dịch."
+  },
+  {
+    "idx": 8,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và có lập luận logic, nhưng trích dẫn luật không chính xác và kết luận về quyền và nghĩa vụ của ông A và bà B không hoàn toàn đúng với quy định pháp luật hiện hành."
+  },
+  {
+    "idx": 9,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định trong Thông tư 12/2025/TT-BYT, lập luận logic và đưa ra kết luận chính xác về việc công ty Dược phẩm X không thực hiện đúng các nghĩa vụ pháp lý."
+  },
+  {
+    "idx": 10,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các điều luật liên quan, lập luận logic và đưa ra kết luận hợp pháp về việc gia hạn kiểm tra hàng hóa cũng như địa điểm kiểm tra."
+  },
+  {
+    "idx": 11,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề về quy trình nghỉ Tết nhưng trích dẫn luật không chính xác và lập luận không rõ ràng, không đưa ra kết luận đúng về quy trình nghỉ Tết của Vietinbank."
+  },
+  {
+    "idx": 12,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề về việc tổ chức hội thảo quốc tế, nhưng không trích dẫn đúng quy định pháp luật và lập luận không chính xác về cơ quan có thẩm quyền cũng như quy trình xin phép."
+  },
+  {
+    "idx": 13,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng có sự nhầm lẫn trong việc trích dẫn quy định về mức bố trí dự phòng ngân sách và không đưa ra kết luận chính xác về tính hợp pháp của việc bố trí dự phòng ngân sách của Ủy ban nhân dân cấp tỉnh."
+  },
+  {
+    "idx": 14,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai về việc công ty A có bị phạt hay không."
+  },
+  {
+    "idx": 15,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng quy định pháp luật và thiếu logic trong việc trình bày hồ sơ hải quan. Kết luận không rõ ràng và không chính xác."
+  },
+  {
+    "idx": 16,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn đúng các quy định pháp luật liên quan. Tuy nhiên, lập luận chưa đủ chặt chẽ và có phần lặp lại, dẫn đến thiếu tính logic trong phân tích. Kết luận về tính hợp pháp của việc sử dụng 6.623 tỷ đồng là đúng."
+  },
+  {
+    "idx": 17,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai về tính hợp pháp của việc tiến hành đối chất."
+  },
+  {
+    "idx": 18,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng các quy định pháp luật liên quan đến phiếu chuyển và nghĩa vụ của các bên. Lập luận và kết luận không chính xác khi không đề cập đến thời hạn sử dụng phiếu chuyển theo quy định cụ thể và cách xử lý khi phiếu hết hạn."
+  },
+  {
+    "idx": 19,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và có lập luận logic, nhưng trích dẫn các văn bản pháp luật không chính xác và không đề cập đến các điều kiện cụ thể theo Nghị định 98/2021/NĐ-CP."
+  },
+  {
+    "idx": 20,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn luật chính xác, nhưng lập luận không rõ ràng và không đi đến kết luận hợp lý về quy trình trình Bộ trưởng Bộ Tài chính."
+  },
+  {
+    "idx": 21,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và đưa ra kết luận chính xác về vi phạm của doanh nghiệp trong việc tuân thủ các quy định về điều kiện phương tiện tham gia giao thông đường bộ."
+  },
+  {
+    "idx": 22,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các điều khoản của Nghị định 94/2025/NĐ-CP, lập luận logic và đi đến kết luận chính xác về tính hợp pháp của việc triển khai giải pháp cho vay ngang hàng của Công ty XYZ."
+  },
+  {
+    "idx": 23,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng luật và không đưa ra lập luận hay kết luận chính xác về quyền và nghĩa vụ của các bên trong vụ việc."
+  },
+  {
+    "idx": 24,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các điều luật liên quan, lập luận logic và đưa ra kết luận hợp pháp phù hợp với quy định của Bộ luật Dân sự 2015."
+  },
+  {
+    "idx": 25,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh không trích dẫn đúng quy định của Luật khám bệnh, chữa bệnh 2023 và lập luận không chính xác về quyền gia hạn giấy phép hành nghề của bác sĩ A và B."
+  },
+  {
+    "idx": 26,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn đúng Quyết định 966/QĐ-BTC. Tuy nhiên, lập luận không rõ ràng và lặp lại nhiều lần, dẫn đến kết luận không chính xác về trách nhiệm pháp lý của Chi cục trưởng."
+  },
+  {
+    "idx": 27,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn sai mức phạt tối đa và không nêu rõ các hình thức xử phạt theo đúng quy định của Nghị định 168/2024/NĐ-CP. Mức phạt tối đa là 75.000.000 đồng, không phải 100.000.000 đồng."
+  },
+  {
+    "idx": 28,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng các quy định pháp luật cụ thể và lập luận không chính xác, dẫn đến kết luận sai về điều kiện thanh lý hàng hóa."
+  },
+  {
+    "idx": 29,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh hoàn toàn đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và đưa ra kết luận đúng về các thủ tục cần thực hiện."
+  },
+  {
+    "idx": 30,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn đúng các quy định pháp luật liên quan và lập luận logic, kết luận chính xác về hậu quả pháp lý của hồ sơ đăng ký doanh nghiệp."
+  },
+  {
+    "idx": 31,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và không đưa ra lập luận rõ ràng về việc xác minh danh tính khách hàng nước ngoài theo quy định hiện hành, dẫn đến kết luận không chính xác."
+  },
+  {
+    "idx": 32,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn đúng các điều luật liên quan. Tuy nhiên, lập luận về việc ông A không đủ điều kiện tha tù trước thời hạn có điều kiện do đã được giảm án một lần là sai, vì theo quy định, ông A vẫn có thể được tha tù trước thời hạn nếu đáp ứng các điều kiện khác."
+  },
+  {
+    "idx": 33,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng quy định pháp luật và lập luận không chính xác về việc chuyển giao hoạt động quản lý ngân sách nhà nước từ cấp huyện sang cấp tỉnh."
+  },
+  {
+    "idx": 34,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và không đưa ra lập luận hợp lý về hậu quả pháp lý cụ thể, dẫn đến kết luận không chính xác."
+  },
+  {
+    "idx": 35,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và lập luận logic, nhưng trích dẫn luật không chính xác vì Nghị định số 15/2025/NĐ-CP không phải là căn cứ pháp lý đúng cho trường hợp này. Kết luận về việc kiểm kê tài sản là chính xác."
+  },
+  {
+    "idx": 36,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng các quy định pháp luật liên quan đến quyền và nghĩa vụ của bên thuê quyền khai thác tài sản kết cấu hạ tầng hàng hải. Lập luận và kết luận không chính xác do thiếu thông tin cụ thể và không đề cập đến các trường hợp không được cho thuê."
+  },
+  {
+    "idx": 37,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không đúng với quy định hiện hành về lỗ chênh lệch tỷ giá hối đoái và thuế TNDN."
+  },
+  {
+    "idx": 38,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh hoàn toàn đúng chủ đề, trích dẫn chính xác các quy định của Luật Đất đai 2024 và Nghị định 151/2025/NĐ-CP, lập luận logic và kết luận chính xác về trách nhiệm của tổ chức kinh tế trong việc sử dụng đất."
+  },
+  {
+    "idx": 39,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn đúng các quy định pháp luật liên quan đến BHXH, lập luận logic và đưa ra kết luận chính xác về hậu quả pháp lý và quyền lợi của công dân."
+  },
+  {
+    "idx": 40,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và không đề cập đến các điều kiện cụ thể về việc chuyển nhượng cổ phần của cổ đông sáng lập, dẫn đến kết luận không chính xác."
+  },
+  {
+    "idx": 41,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và không có lập luận logic rõ ràng, dẫn đến kết luận sai về quyền của quỹ đầu tư bất động sản."
+  },
+  {
+    "idx": 42,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai về việc bản án tuân thủ quy định."
+  },
+  {
+    "idx": 43,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các điều luật liên quan, lập luận logic và đưa ra kết luận chính xác về hậu quả pháp lý đối với SGD BĐS và các cá nhân liên quan."
+  },
+  {
+    "idx": 44,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và không đưa ra được mức lương tối đa cụ thể, dẫn đến lập luận và kết luận không chính xác."
+  },
+  {
+    "idx": 45,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và lập luận logic, nhưng trích dẫn về thời gian nắm giữ cổ phần của cổ đông sáng lập không chính xác và kết luận về nghĩa vụ của cổ đông lớn không hoàn toàn đúng với quy định pháp luật."
+  },
+  {
+    "idx": 46,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không chính xác về nội dung Nghị quyết 68-NQ/TW năm 2025, khi cho rằng hình thức thuế khoán sẽ được tăng cường áp dụng, trong khi thực tế là sẽ bị xóa bỏ chậm nhất vào năm 2026."
+  },
+  {
+    "idx": 47,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn các quy định pháp luật liên quan. Tuy nhiên, lập luận về tiêu chí đánh giá và phương pháp phân loại không chính xác, dẫn đến kết luận sai về loại cảng biển của Công ty X."
+  },
+  {
+    "idx": 48,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và kết luận phù hợp với tình huống đã nêu."
+  },
+  {
+    "idx": 49,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và đi đến kết luận chính xác về quyền và nghĩa vụ của Tổ chức A trong việc thực hiện dự án thí điểm nhà ở thương mại."
+  },
+  {
+    "idx": 50,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và đưa ra kết luận chính xác về hành vi của khách hàng A và B."
+  },
+  {
+    "idx": 51,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và không liên quan đến hành vi của Giám đốc. Lập luận và kết luận không hợp lý và không phù hợp với các quy định pháp luật hiện hành."
+  },
+  {
+    "idx": 52,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn đúng quy định của Thông tư 200/2014/TT-BTC. Tuy nhiên, lập luận về việc không được phản ánh chi phí sửa chữa tài sản cố định và chi phí khấu hao bất động sản đầu tư cho thuê vào tài khoản 632 là không chính xác, vì theo quy định, các chi phí này có thể được phản ánh vào tài khoản 632 nếu chúng liên quan đến sản xuất."
+  },
+  {
+    "idx": 53,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn đúng luật, nhưng phần lập luận và kết luận không rõ ràng và có sự lặp lại không cần thiết, làm giảm tính chính xác và logic của câu trả lời."
+  },
+  {
+    "idx": 54,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đã bám sát chủ đề và cung cấp quy trình chi tiết về thu nộp và quản lý ngân sách nhà nước, đồng thời trích dẫn đúng các quy định liên quan và lập luận logic, dẫn đến kết luận chính xác về trách nhiệm của Giám đốc Kho bạc Nhà nước khu vực 7."
+  },
+  {
+    "idx": 55,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn đúng Thông tư 61/2024/TT-NHNN, nhưng lập luận không rõ ràng và thiếu kết luận chính xác về quyền từ chối của ngân hàng thương mại."
+  },
+  {
+    "idx": 56,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn và phân tích các quy định pháp luật không chính xác, dẫn đến lập luận và kết luận sai lệch so với đáp án chuẩn."
+  },
+  {
+    "idx": 57,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn đúng các điều khoản của Luật Các tổ chức tín dụng 2024 và lập luận logic, kết luận chính xác về khả năng cấp Giấy phép cho Công ty TNHH ABC."
+  },
+  {
+    "idx": 58,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn đúng quy định pháp luật và lập luận logic, dẫn đến kết luận chính xác về việc ngân hàng hợp tác xã ABC không đủ điều kiện để thành lập văn phòng đại diện ở nước ngoài."
+  },
+  {
+    "idx": 59,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và đưa ra kết luận phù hợp với các quy định hiện hành về giám định tiền giả."
+  },
+  {
+    "idx": 60,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và không có lập luận logic rõ ràng để hỗ trợ kết luận. Hơn nữa, kết luận không phù hợp với quy định pháp luật hiện hành."
+  },
+  {
+    "idx": 61,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai về khả năng cấp lại hoặc đổi giấy phép lái xe của anh A."
+  },
+  {
+    "idx": 62,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh hoàn toàn đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và đưa ra kết luận chính xác về nghĩa vụ và hậu quả pháp lý của Công ty A trong trường hợp không thông báo thay đổi kế toán trưởng."
+  },
+  {
+    "idx": 63,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn đúng quy định pháp luật, lập luận logic và đưa ra kết luận chính xác về tính hợp pháp của việc Ngân hàng Thương mại A tự ý chấm dứt hoạt động phòng giao dịch."
+  },
+  {
+    "idx": 64,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và lập luận logic, nhưng trích dẫn luật không chính xác và kết luận về việc không được trừ khoản chi là sai do không xem xét đầy đủ các quy định hiện hành."
+  },
+  {
+    "idx": 65,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Thí sinh đã đúng chủ đề khi phân tích hành vi vi phạm, nhưng trích dẫn Điều 218 không chính xác và không đưa ra kết luận đúng về hình phạt cũng như quy trình xử lý hình sự."
+  },
+  {
+    "idx": 66,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh hoàn toàn đúng chủ đề, trích dẫn chính xác các điều luật liên quan và lập luận logic, kết luận cũng đúng với quy định pháp luật hiện hành về quản lý, sử dụng tài sản công."
+  },
+  {
+    "idx": 67,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng sai về trích dẫn luật và lập luận. Doanh nghiệp vi phạm quy định khi ghi thêm thông tin không được phép trên Phiếu xuất kho và áp dụng thuế suất không đúng cho hàng hóa xuất khẩu tại chỗ."
+  },
+  {
+    "idx": 68,
+    "relevance": 0,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh không liên quan đến câu hỏi và không cung cấp thông tin pháp lý chính xác về việc xây dựng nhà ở tạm trên đất nông nghiệp. Nội dung quá dài và không đi vào vấn đề cụ thể, dẫn đến việc không có lập luận hợp lý và kết luận sai."
+  },
+  {
+    "idx": 69,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không rõ ràng, dẫn đến kết luận sai về quyền tác giả."
+  },
+  {
+    "idx": 70,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng luật và không đưa ra lập luận hợp lý, dẫn đến kết luận không chính xác."
+  },
+  {
+    "idx": 71,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn về các nội dung tối thiểu của hợp đồng vận chuyển hàng hóa không chính xác và không đưa ra kết luận rõ ràng về tính hợp pháp của hợp đồng và xe ô tô."
+  },
+  {
+    "idx": 72,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn luật chính xác. Tuy nhiên, kết luận về việc người thừa kế có quyền tiếp tục thực hiện nghĩa vụ góp vốn là không chính xác, vì quyền sử dụng đất sẽ được xử lý theo quy định pháp luật về thừa kế và quyết định tuyên bố phá sản của doanh nghiệp."
+  },
+  {
+    "idx": 73,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận thiếu logic, không đi vào các quy định cụ thể về xử phạt hành chính như trong đáp án chuẩn."
+  },
+  {
+    "idx": 74,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các điều khoản của Luật Chứng khoán 2019, lập luận logic và đi đến kết luận chính xác về việc công ty không đủ điều kiện chào bán cổ phiếu ra công chúng."
+  },
+  {
+    "idx": 75,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Thí sinh đã đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai về trách nhiệm của công ty trong việc trả trợ cấp thôi việc."
+  },
+  {
+    "idx": 76,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai về mức xử phạt và trách nhiệm của anh A."
+  },
+  {
+    "idx": 77,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và lập luận logic, nhưng trích dẫn luật không chính xác vì không đề cập đến Luật Trật tự, an toàn giao thông đường bộ 2024 mà chỉ nhắc đến Luật Ngoại giao và Luật Tổ chức Chính phủ. Kết luận về quyền sử dụng biển số xe 'QT' là đúng."
+  },
+  {
+    "idx": 78,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và kết luận hợp lý về tính hợp pháp của việc kê khai và nghĩa vụ của doanh nghiệp."
+  },
+  {
+    "idx": 79,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác Nghị định 102/2025/NĐ-CP và lập luận logic về quyền và nghĩa vụ của cơ sở y tế cũng như kết luận về vi phạm nghĩa vụ pháp lý."
+  },
+  {
+    "idx": 80,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và kết luận chính xác rằng Tòa án không phải ra quyết định thi hành án đối với mỗi bản án riêng lẻ. Tuy nhiên, việc trích dẫn Điều 125 Bộ luật Tố tụng hình sự không chính xác và lập luận về quy trình thi hành án không phù hợp với quy định hiện hành."
+  },
+  {
+    "idx": 81,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh hoàn toàn đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và đưa ra kết luận chính xác về hậu quả pháp lý và tác động đến quyết định đầu tư dự án."
+  },
+  {
+    "idx": 82,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và lập luận logic, nhưng trích dẫn luật không chính xác vì Nghị định 11/2020/NĐ-CP không phải là văn bản hiện hành cho quy định về trò chơi điện tử, mà là Nghị định 147/2024/NĐ-CP."
+  },
+  {
+    "idx": 83,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và đưa ra kết luận chính xác về tính hợp pháp của việc ủy quyền nhập khẩu và hiệu lực của Phiếu công bố sản phẩm mỹ phẩm."
+  },
+  {
+    "idx": 84,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không rõ ràng, dẫn đến kết luận sai về tính hợp pháp của hành vi giảm lương và quyền chấm dứt hợp đồng của người lao động."
+  },
+  {
+    "idx": 85,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các điều luật liên quan, lập luận logic và đưa ra kết luận chính xác về trách nhiệm của cả người lao động và người sử dụng lao động theo Luật An toàn vệ sinh lao động 2015."
+  },
+  {
+    "idx": 86,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và đưa ra kết luận phù hợp với các hậu quả pháp lý có thể xảy ra."
+  },
+  {
+    "idx": 87,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các điều luật liên quan, lập luận logic và đưa ra kết luận đúng về hậu quả pháp lý khi công ty Y sử dụng anh A vượt quá 5 năm trong công việc nặng nhọc, độc hại, nguy hiểm."
+  },
+  {
+    "idx": 88,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và có lập luận logic, nhưng trích dẫn luật không chính xác và kết luận không đầy đủ về các yêu cầu cụ thể mà doanh nghiệp cần tuân thủ."
+  },
+  {
+    "idx": 89,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và không đưa ra lập luận hợp lý về quyền bồi thường và thu hồi đất, dẫn đến kết luận sai lệch."
+  },
+  {
+    "idx": 90,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Thí sinh đã phân tích đúng chủ đề nhưng trích dẫn và áp dụng các điều kiện của Luật Đấu thầu 2023 không chính xác, dẫn đến lập luận và kết luận sai về quyền lợi của nhà thầu."
+  },
+  {
+    "idx": 91,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn và áp dụng các điều khoản của Nghị định 168/2024/NĐ-CP không chính xác, dẫn đến kết luận về mức phạt không đúng với quy định hiện hành."
+  },
+  {
+    "idx": 92,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn luật chính xác, nhưng lập luận không chính xác khi cho rằng việc đăng ký xe không hợp lệ do không kiểm tra thực tế, trong khi Thông tư 13/2025/TT-BCA cho phép thực hiện đăng ký trực tuyến mà không cần kiểm tra thực tế."
+  },
+  {
+    "idx": 93,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng quy định của Thông tư 01/2021/TT-BGDĐT và không đưa ra lập luận chính xác về việc bổ nhiệm chức danh nghề nghiệp cũng như mức phụ cấp ưu đãi nghề."
+  },
+  {
+    "idx": 94,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn chính xác các quy định pháp luật liên quan đến Hiến pháp. Lập luận và kết luận đều hợp lý và chính xác, phản ánh đúng hậu quả pháp lý và chính trị của việc không tuân thủ Hiến pháp."
+  },
+  {
+    "idx": 95,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh có nội dung liên quan đến chủ đề nhưng trích dẫn luật không chính xác và lập luận không đúng với quy định pháp luật hiện hành, dẫn đến kết luận sai về việc sử dụng Sổ sức khoẻ điện tử cho bệnh nhân người nước ngoài chưa có tài khoản định danh điện tử."
+  },
+  {
+    "idx": 96,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng các bước theo Thông tư 08/2024/TT-BTNMT, và lập luận không đầy đủ, không đi vào các bước cụ thể cần thực hiện để cập nhật, chỉnh lý biến động đất đai."
+  },
+  {
+    "idx": 97,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định của Luật Biển Việt Nam 2012 và lập luận logic, dẫn đến kết luận hợp lý về quy trình truy đuổi tàu thuyền vi phạm."
+  },
+  {
+    "idx": 98,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn chính xác các quy định pháp luật liên quan. Lập luận logic và kết luận phù hợp với yêu cầu của câu hỏi."
+  },
+  {
+    "idx": 99,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không rõ ràng, dẫn đến kết luận không chính xác."
+  },
+  {
+    "idx": 100,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn chính xác các điều khoản của Luật Đầu tư công 2024 và Nghị định 85/2025/NĐ-CP. Lập luận và kết luận không rõ ràng và thiếu chính xác về việc dự án có thuộc đối tượng sử dụng vốn đầu tư công hay không."
+  },
+  {
+    "idx": 101,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và đưa ra kết luận chính xác về quyền và nghĩa vụ của tổ chức kinh tế trong việc nộp hồ sơ đăng ký đất đai lần đầu."
+  },
+  {
+    "idx": 102,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các nghị quyết liên quan và lập luận logic, kết luận cũng chính xác về các ưu đãi thuế cho doanh nghiệp khởi nghiệp sáng tạo."
+  },
+  {
+    "idx": 103,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai về mức phạt và các quy định liên quan."
+  },
+  {
+    "idx": 104,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và trích dẫn các quy định pháp luật liên quan đến mua bán căn hộ chung cư cho người nước ngoài. Tuy nhiên, kết luận về việc căn hộ có dấu hiệu xuống cấp nghiêm trọng không được nêu rõ trong quy trình mua bán, dẫn đến khả năng không đảm bảo an toàn cho người mua."
+  },
+  {
+    "idx": 105,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn đúng luật và lập luận logic, kết luận cũng chính xác về việc Công ty TNHH ABC đủ điều kiện trở thành thành viên của Quỹ tín dụng nhân dân."
+  },
+  {
+    "idx": 106,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và lập luận logic, nhưng trích dẫn luật không chính xác và kết luận về mức phạt không đúng với quy định hiện hành."
+  },
+  {
+    "idx": 107,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn đúng các quy định pháp luật liên quan, lập luận logic và đưa ra kết luận chính xác về quyền và trách nhiệm của Chi cục trưởng trong tình huống nêu trên."
+  },
+  {
+    "idx": 108,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề về bảo lưu thời gian đóng BHXH nhưng trích dẫn luật không chính xác và lập luận về mức đóng BHXH tối đa cũng sai, dẫn đến kết luận không đúng."
+  },
+  {
+    "idx": 109,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai về quyền và nghĩa vụ của ông A trong trường hợp này."
+  },
+  {
+    "idx": 110,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận sai về việc nộp hồ sơ xin thôi quốc tịch. Anh Nam vẫn có thể nộp hồ sơ nhưng không được chấp thuận do đang bị truy cứu trách nhiệm hình sự."
+  },
+  {
+    "idx": 111,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn và phân tích luật không chính xác, không đưa ra kết luận rõ ràng về quyền hạn của Ngân hàng Nhà nước trong việc cấp phép hoạt động ngoại hối cho tổ chức tín dụng gặp khó khăn tài chính."
+  },
+  {
+    "idx": 112,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn các điều khoản không chính xác và không đưa ra lập luận hợp lý về quy trình và hậu quả khi không cập nhật thông tin, dẫn đến kết luận sai."
+  },
+  {
+    "idx": 113,
+    "relevance": 0,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh không liên quan đến câu hỏi và không trích dẫn đúng luật, đồng thời không có lập luận logic và kết luận sai lệch."
+  },
+  {
+    "idx": 114,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai về mức xử phạt và quyền của các bên liên quan."
+  },
+  {
+    "idx": 115,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng các điều luật liên quan đến kiểm tra hiện trạng và xử lý vi phạm trong lĩnh vực đất đai. Hơn nữa, lập luận không có sự liên kết và không đi đến kết luận chính xác về trách nhiệm xử lý vi phạm."
+  },
+  {
+    "idx": 116,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn sai quy định về mức đóng bảo hiểm y tế cho sĩ quan quân đội, dẫn đến lập luận và kết luận không chính xác."
+  },
+  {
+    "idx": 117,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận thiếu logic, không đi vào vấn đề cụ thể của thương lượng tập thể theo Bộ luật Lao động 2019."
+  },
+  {
+    "idx": 118,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các điều luật liên quan, lập luận logic và đưa ra kết luận đúng về điều kiện hưởng trợ cấp thôi việc của anh A."
+  },
+  {
+    "idx": 119,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn đúng các quy định pháp luật liên quan, lập luận logic và kết luận chính xác về quy trình xử lý sai sót trong biên bản xử phạt vi phạm hành chính."
+  },
+  {
+    "idx": 120,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh hoàn toàn đúng chủ đề, trích dẫn chính xác các điều khoản trong Thông tư 12/2025/TT-BYT, lập luận logic và đi đến kết luận chính xác về quy trình gia hạn giấy đăng ký lưu hành thuốc."
+  },
+  {
+    "idx": 121,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không đúng với quy định của Luật Bảo hiểm xã hội 2024, dẫn đến kết luận sai về trách nhiệm đóng bảo hiểm xã hội trong thời gian tạm hoãn hợp đồng."
+  },
+  {
+    "idx": 122,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn các điều luật không chính xác và không đưa ra lập luận hợp lý để kết luận về yêu cầu ly hôn của người vợ."
+  },
+  {
+    "idx": 123,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh hoàn toàn đúng chủ đề, trích dẫn chính xác các điều khoản của Luật Kinh doanh bất động sản 2023, lập luận logic và đưa ra kết luận chính xác về vi phạm của anh Nam."
+  },
+  {
+    "idx": 124,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và kết luận rằng việc tổ chức lại QTDND không được chấp thuận. Tuy nhiên, thí sinh không trích dẫn đúng các điều khoản cụ thể trong luật và lý luận không rõ ràng, dẫn đến việc lập luận không chính xác."
+  },
+  {
+    "idx": 125,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng các điều khoản của Luật Đất đai 2024 và không đưa ra lập luận hợp lý cũng như kết luận chính xác về quyền lợi của ông A và ông B."
+  },
+  {
+    "idx": 126,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai về khả năng giải quyết ly hôn của Tòa án trong trường hợp này."
+  },
+  {
+    "idx": 127,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn các điều luật không chính xác và không đưa ra được kết luận hợp lý về quyền và nghĩa vụ của người có thẩm quyền trong trường hợp cụ thể này."
+  },
+  {
+    "idx": 128,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không logic, dẫn đến kết luận sai. Việc lặp lại nhiều điều khoản mà không có sự phân tích cụ thể làm giảm tính thuyết phục của câu trả lời."
+  },
+  {
+    "idx": 129,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng quy định pháp luật hiện hành về việc nộp hồ sơ đăng ký hộ kinh doanh. Lập luận và kết luận cũng không chính xác vì ông A vẫn có thể nộp hồ sơ tại xã Z trong cùng tỉnh Y."
+  },
+  {
+    "idx": 130,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn về mức tối thiểu giá trị tài sản ròng không chính xác và lập luận không đúng với quy định pháp luật, dẫn đến kết luận sai."
+  },
+  {
+    "idx": 131,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và lập luận logic, nhưng trích dẫn luật không chính xác và kết luận không đầy đủ, thiếu thông tin về các quy định cụ thể cần áp dụng khi có sự thay đổi về đơn vị hành chính cấp tỉnh."
+  },
+  {
+    "idx": 132,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng các quy định pháp luật liên quan đến việc cấp thẻ bảo hiểm y tế cho trẻ em và không đưa ra kết luận chính xác về nghĩa vụ và quyền của anh A trong trường hợp cụ thể này."
+  },
+  {
+    "idx": 133,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng các quy định pháp luật hiện hành và lập luận không logic, dẫn đến kết luận không chính xác."
+  },
+  {
+    "idx": 134,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề và có lập luận logic, nhưng trích dẫn luật không chính xác vì không đề cập đến các điều khoản cụ thể liên quan đến cưỡng chế theo Luật Xử lý vi phạm hành chính 2012 sửa đổi 2020. Kết luận về quyền cưỡng chế của cơ quan có thẩm quyền là đúng."
+  },
+  {
+    "idx": 135,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh hoàn toàn đúng chủ đề, trích dẫn chính xác Điều 17 Nghị định 23/2025/NĐ-CP, lập luận logic và kết luận chính xác rằng doanh nghiệp không được ký số hợp đồng điện tử do phần mềm không đáp ứng yêu cầu pháp luật."
+  },
+  {
+    "idx": 136,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn và áp dụng quy định của Luật Bảo hiểm xã hội 2024 không chính xác. Thời gian nghỉ thai sản tối đa cho trường hợp của chị Lan là 40 ngày, không phải 14 ngày như thí sinh nêu."
+  },
+  {
+    "idx": 137,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác quy định pháp luật liên quan, lập luận logic và kết luận phù hợp với tình huống đã nêu."
+  },
+  {
+    "idx": 138,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác các quy định pháp luật liên quan, lập luận logic và đưa ra kết luận chính xác về hậu quả pháp lý đối với thương nhân và Bộ Công Thương."
+  },
+  {
+    "idx": 139,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác và lập luận không hợp lý khi cho rằng nghĩa vụ chăm sóc cha mẹ không bắt buộc đối với tất cả các con. Kết luận về nghĩa vụ chính cũng không chính xác."
+  },
+  {
+    "idx": 140,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn đúng các điều khoản của Luật Chứng khoán 2019, lập luận logic và kết luận chính xác về việc công ty không được cấp Giấy phép do không đáp ứng điều kiện về báo cáo tài chính của cổ đông tổ chức."
+  },
+  {
+    "idx": 141,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng trích dẫn luật không chính xác. Anh Nam không cần đăng ký tạm trú vì thời gian ở nhờ dưới 30 ngày, và lý do về việc phải đăng ký tạm trú là sai. Kết luận về việc không cần công chứng, chứng thực là đúng."
+  },
+  {
+    "idx": 142,
+    "relevance": 1,
+    "legal_citation": 1,
+    "reasoning_accuracy": 1,
+    "conclusion_accuracy": 1,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề, trích dẫn chính xác Nghị định 60/2021/NĐ-CP và lập luận logic, kết luận đúng về nhóm đơn vị sự nghiệp công và trách nhiệm quản lý tài sản công."
+  },
+  {
+    "idx": 143,
+    "relevance": 1,
+    "legal_citation": 0,
+    "reasoning_accuracy": 0,
+    "conclusion_accuracy": 0,
+    "brief_explanation": "Câu trả lời của thí sinh đúng chủ đề nhưng không trích dẫn đúng quy định pháp luật hiện hành về đất công ích và không đưa ra lập luận hợp lý cũng như kết luận chính xác về việc cấp Giấy chứng nhận quyền sử dụng đất cho ông A."
+  }
+]

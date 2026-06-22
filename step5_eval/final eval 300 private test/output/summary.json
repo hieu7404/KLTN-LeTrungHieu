@@ -1,0 +1,452 @@
+{
+  "overall": {
+    "baseline": {
+      "relevance": 99.33333333333333,
+      "legal_citation": 38.333333333333336,
+      "reasoning_accuracy": 48.666666666666664,
+      "conclusion_accuracy": 45.666666666666664,
+      "overall": 58.0,
+      "n": 300
+    },
+    "sft": {
+      "relevance": 98.0,
+      "legal_citation": 31.666666666666668,
+      "reasoning_accuracy": 51.333333333333336,
+      "conclusion_accuracy": 43.666666666666664,
+      "overall": 56.166666666666664,
+      "n": 300
+    },
+    "sft_kto": {
+      "relevance": 97.33333333333333,
+      "legal_citation": 31.333333333333332,
+      "reasoning_accuracy": 54.333333333333336,
+      "conclusion_accuracy": 42.333333333333336,
+      "overall": 56.333333333333336,
+      "n": 300
+    }
+  },
+  "delta_kto_vs_sft_overall": 0.1666666666666714,
+  "delta_kto_vs_baseline_overall": -1.6666666666666643,
+  "breakdowns": {
+    "difficulty_level": {
+      "baseline": {
+        "hard": {
+          "relevance": 99.39759036144578,
+          "legal_citation": 37.34939759036145,
+          "reasoning_accuracy": 48.19277108433735,
+          "conclusion_accuracy": 42.16867469879518,
+          "overall": 56.77710843373494,
+          "n": 166
+        },
+        "medium": {
+          "relevance": 99.25373134328358,
+          "legal_citation": 39.55223880597015,
+          "reasoning_accuracy": 49.25373134328358,
+          "conclusion_accuracy": 50.0,
+          "overall": 59.514925373134325,
+          "n": 134
+        }
+      },
+      "sft": {
+        "hard": {
+          "relevance": 98.19277108433735,
+          "legal_citation": 31.927710843373493,
+          "reasoning_accuracy": 48.19277108433735,
+          "conclusion_accuracy": 43.975903614457835,
+          "overall": 55.57228915662651,
+          "n": 166
+        },
+        "medium": {
+          "relevance": 97.76119402985074,
+          "legal_citation": 31.34328358208955,
+          "reasoning_accuracy": 55.223880597014926,
+          "conclusion_accuracy": 43.28358208955224,
+          "overall": 56.90298507462686,
+          "n": 134
+        }
+      },
+      "sft_kto": {
+        "hard": {
+          "relevance": 97.59036144578313,
+          "legal_citation": 33.734939759036145,
+          "reasoning_accuracy": 51.204819277108435,
+          "conclusion_accuracy": 42.7710843373494,
+          "overall": 56.325301204819276,
+          "n": 166
+        },
+        "medium": {
+          "relevance": 97.01492537313433,
+          "legal_citation": 28.35820895522388,
+          "reasoning_accuracy": 58.208955223880594,
+          "conclusion_accuracy": 41.791044776119406,
+          "overall": 56.343283582089555,
+          "n": 134
+        }
+      }
+    },
+    "bloom_level": {
+      "baseline": {
+        "apply": {
+          "relevance": 98.98989898989899,
+          "legal_citation": 42.42424242424242,
+          "reasoning_accuracy": 50.505050505050505,
+          "conclusion_accuracy": 48.98989898989899,
+          "overall": 60.22727272727273,
+          "n": 198
+        },
+        "analyze": {
+          "relevance": 100.0,
+          "legal_citation": 30.0,
+          "reasoning_accuracy": 45.0,
+          "conclusion_accuracy": 40.0,
+          "overall": 53.75,
+          "n": 20
+        },
+        "understand": {
+          "relevance": 100.0,
+          "legal_citation": 32.55813953488372,
+          "reasoning_accuracy": 55.81395348837209,
+          "conclusion_accuracy": 44.18604651162791,
+          "overall": 58.13953488372093,
+          "n": 43
+        },
+        "remember": {
+          "relevance": 100.0,
+          "legal_citation": 28.205128205128204,
+          "reasoning_accuracy": 33.333333333333336,
+          "conclusion_accuracy": 33.333333333333336,
+          "overall": 48.717948717948715,
+          "n": 39
+        }
+      },
+      "sft": {
+        "apply": {
+          "relevance": 97.97979797979798,
+          "legal_citation": 32.323232323232325,
+          "reasoning_accuracy": 54.54545454545455,
+          "conclusion_accuracy": 44.94949494949495,
+          "overall": 57.44949494949495,
+          "n": 198
+        },
+        "analyze": {
+          "relevance": 95.0,
+          "legal_citation": 60.0,
+          "reasoning_accuracy": 70.0,
+          "conclusion_accuracy": 70.0,
+          "overall": 73.75,
+          "n": 20
+        },
+        "understand": {
+          "relevance": 97.67441860465117,
+          "legal_citation": 18.6046511627907,
+          "reasoning_accuracy": 39.53488372093023,
+          "conclusion_accuracy": 30.232558139534884,
+          "overall": 46.51162790697674,
+          "n": 43
+        },
+        "remember": {
+          "relevance": 100.0,
+          "legal_citation": 28.205128205128204,
+          "reasoning_accuracy": 38.46153846153846,
+          "conclusion_accuracy": 38.46153846153846,
+          "overall": 51.282051282051285,
+          "n": 39
+        }
+      },
+      "sft_kto": {
+        "apply": {
+          "relevance": 97.97979797979798,
+          "legal_citation": 31.818181818181817,
+          "reasoning_accuracy": 56.06060606060606,
+          "conclusion_accuracy": 44.44444444444444,
+          "overall": 57.57575757575758,
+          "n": 198
+        },
+        "analyze": {
+          "relevance": 95.0,
+          "legal_citation": 55.0,
+          "reasoning_accuracy": 75.0,
+          "conclusion_accuracy": 70.0,
+          "overall": 73.75,
+          "n": 20
+        },
+        "understand": {
+          "relevance": 100.0,
+          "legal_citation": 16.27906976744186,
+          "reasoning_accuracy": 48.83720930232558,
+          "conclusion_accuracy": 30.232558139534884,
+          "overall": 48.83720930232558,
+          "n": 43
+        },
+        "remember": {
+          "relevance": 92.3076923076923,
+          "legal_citation": 33.333333333333336,
+          "reasoning_accuracy": 41.02564102564103,
+          "conclusion_accuracy": 30.76923076923077,
+          "overall": 49.35897435897436,
+          "n": 39
+        }
+      }
+    },
+    "question_type": {
+      "baseline": {
+        "procedure": {
+          "relevance": 100.0,
+          "legal_citation": 28.571428571428573,
+          "reasoning_accuracy": 38.775510204081634,
+          "conclusion_accuracy": 34.69387755102041,
+          "overall": 50.51020408163265,
+          "n": 49
+        },
+        "when_question": {
+          "relevance": 100.0,
+          "legal_citation": 26.31578947368421,
+          "reasoning_accuracy": 42.10526315789474,
+          "conclusion_accuracy": 36.8421052631579,
+          "overall": 51.31578947368421,
+          "n": 19
+        },
+        "comparison": {
+          "relevance": 100.0,
+          "legal_citation": 0.0,
+          "reasoning_accuracy": 0.0,
+          "conclusion_accuracy": 0.0,
+          "overall": 25.0,
+          "n": 1
+        },
+        "scenario_analysis": {
+          "relevance": 97.29729729729729,
+          "legal_citation": 45.945945945945944,
+          "reasoning_accuracy": 50.0,
+          "conclusion_accuracy": 48.648648648648646,
+          "overall": 60.47297297297297,
+          "n": 74
+        },
+        "how_question": {
+          "relevance": 100.0,
+          "legal_citation": 40.65934065934066,
+          "reasoning_accuracy": 50.54945054945055,
+          "conclusion_accuracy": 49.45054945054945,
+          "overall": 60.16483516483517,
+          "n": 91
+        },
+        "consequence": {
+          "relevance": 100.0,
+          "legal_citation": 45.45454545454545,
+          "reasoning_accuracy": 63.63636363636363,
+          "conclusion_accuracy": 45.45454545454545,
+          "overall": 63.63636363636363,
+          "n": 11
+        },
+        "condition": {
+          "relevance": 100.0,
+          "legal_citation": 27.272727272727273,
+          "reasoning_accuracy": 31.818181818181817,
+          "conclusion_accuracy": 36.36363636363637,
+          "overall": 48.86363636363637,
+          "n": 22
+        },
+        "why_question": {
+          "relevance": 100.0,
+          "legal_citation": 44.44444444444444,
+          "reasoning_accuracy": 77.77777777777777,
+          "conclusion_accuracy": 66.66666666666667,
+          "overall": 72.22222222222223,
+          "n": 9
+        },
+        "what_question": {
+          "relevance": 100.0,
+          "legal_citation": 36.36363636363637,
+          "reasoning_accuracy": 81.81818181818181,
+          "conclusion_accuracy": 63.63636363636363,
+          "overall": 70.45454545454545,
+          "n": 11
+        },
+        "rights_obligations": {
+          "relevance": 100.0,
+          "legal_citation": 46.15384615384615,
+          "reasoning_accuracy": 46.15384615384615,
+          "conclusion_accuracy": 46.15384615384615,
+          "overall": 59.61538461538461,
+          "n": 13
+        }
+      },
+      "sft": {
+        "procedure": {
+          "relevance": 100.0,
+          "legal_citation": 26.53061224489796,
+          "reasoning_accuracy": 46.93877551020408,
+          "conclusion_accuracy": 30.612244897959183,
+          "overall": 51.02040816326531,
+          "n": 49
+        },
+        "when_question": {
+          "relevance": 100.0,
+          "legal_citation": 21.05263157894737,
+          "reasoning_accuracy": 36.8421052631579,
+          "conclusion_accuracy": 31.57894736842105,
+          "overall": 47.36842105263158,
+          "n": 19
+        },
+        "comparison": {
+          "relevance": 100.0,
+          "legal_citation": 0.0,
+          "reasoning_accuracy": 0.0,
+          "conclusion_accuracy": 0.0,
+          "overall": 25.0,
+          "n": 1
+        },
+        "scenario_analysis": {
+          "relevance": 98.64864864864865,
+          "legal_citation": 39.189189189189186,
+          "reasoning_accuracy": 56.75675675675676,
+          "conclusion_accuracy": 56.75675675675676,
+          "overall": 62.83783783783784,
+          "n": 74
+        },
+        "how_question": {
+          "relevance": 98.9010989010989,
+          "legal_citation": 26.373626373626372,
+          "reasoning_accuracy": 50.54945054945055,
+          "conclusion_accuracy": 36.26373626373626,
+          "overall": 53.02197802197802,
+          "n": 91
+        },
+        "consequence": {
+          "relevance": 100.0,
+          "legal_citation": 36.36363636363637,
+          "reasoning_accuracy": 54.54545454545455,
+          "conclusion_accuracy": 45.45454545454545,
+          "overall": 59.09090909090909,
+          "n": 11
+        },
+        "condition": {
+          "relevance": 95.45454545454545,
+          "legal_citation": 27.272727272727273,
+          "reasoning_accuracy": 45.45454545454545,
+          "conclusion_accuracy": 50.0,
+          "overall": 54.54545454545455,
+          "n": 22
+        },
+        "why_question": {
+          "relevance": 88.88888888888889,
+          "legal_citation": 44.44444444444444,
+          "reasoning_accuracy": 44.44444444444444,
+          "conclusion_accuracy": 44.44444444444444,
+          "overall": 55.55555555555556,
+          "n": 9
+        },
+        "what_question": {
+          "relevance": 100.0,
+          "legal_citation": 54.54545454545455,
+          "reasoning_accuracy": 81.81818181818181,
+          "conclusion_accuracy": 81.81818181818181,
+          "overall": 79.54545454545455,
+          "n": 11
+        },
+        "rights_obligations": {
+          "relevance": 84.61538461538461,
+          "legal_citation": 38.46153846153846,
+          "reasoning_accuracy": 53.84615384615385,
+          "conclusion_accuracy": 46.15384615384615,
+          "overall": 55.76923076923077,
+          "n": 13
+        }
+      },
+      "sft_kto": {
+        "procedure": {
+          "relevance": 95.91836734693878,
+          "legal_citation": 16.3265306122449,
+          "reasoning_accuracy": 51.02040816326531,
+          "conclusion_accuracy": 28.571428571428573,
+          "overall": 47.95918367346939,
+          "n": 49
+        },
+        "when_question": {
+          "relevance": 89.47368421052632,
+          "legal_citation": 21.05263157894737,
+          "reasoning_accuracy": 47.36842105263158,
+          "conclusion_accuracy": 31.57894736842105,
+          "overall": 47.36842105263158,
+          "n": 19
+        },
+        "comparison": {
+          "relevance": 100.0,
+          "legal_citation": 0.0,
+          "reasoning_accuracy": 0.0,
+          "conclusion_accuracy": 0.0,
+          "overall": 25.0,
+          "n": 1
+        },
+        "scenario_analysis": {
+          "relevance": 98.64864864864865,
+          "legal_citation": 39.189189189189186,
+          "reasoning_accuracy": 55.4054054054054,
+          "conclusion_accuracy": 48.648648648648646,
+          "overall": 60.47297297297297,
+          "n": 74
+        },
+        "how_question": {
+          "relevance": 97.8021978021978,
+          "legal_citation": 30.76923076923077,
+          "reasoning_accuracy": 58.24175824175824,
+          "conclusion_accuracy": 42.857142857142854,
+          "overall": 57.417582417582416,
+          "n": 91
+        },
+        "consequence": {
+          "relevance": 100.0,
+          "legal_citation": 45.45454545454545,
+          "reasoning_accuracy": 63.63636363636363,
+          "conclusion_accuracy": 63.63636363636363,
+          "overall": 68.18181818181819,
+          "n": 11
+        },
+        "condition": {
+          "relevance": 100.0,
+          "legal_citation": 27.272727272727273,
+          "reasoning_accuracy": 50.0,
+          "conclusion_accuracy": 45.45454545454545,
+          "overall": 55.68181818181818,
+          "n": 22
+        },
+        "why_question": {
+          "relevance": 100.0,
+          "legal_citation": 44.44444444444444,
+          "reasoning_accuracy": 33.333333333333336,
+          "conclusion_accuracy": 22.22222222222222,
+          "overall": 50.0,
+          "n": 9
+        },
+        "what_question": {
+          "relevance": 90.9090909090909,
+          "legal_citation": 63.63636363636363,
+          "reasoning_accuracy": 72.72727272727273,
+          "conclusion_accuracy": 72.72727272727273,
+          "overall": 75.0,
+          "n": 11
+        },
+        "rights_obligations": {
+          "relevance": 100.0,
+          "legal_citation": 23.076923076923077,
+          "reasoning_accuracy": 46.15384615384615,
+          "conclusion_accuracy": 38.46153846153846,
+          "overall": 51.92307692307692,
+          "n": 13
+        }
+      }
+    }
+  },
+  "settings": {
+    "precision": "BF16",
+    "do_sample": false,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 1200,
+    "enable_thinking": false,
+    "system_prompt": null,
+    "judge": "gpt-4o-mini",
+    "judge_temp": 0.1,
+    "test_set": "VLSP Private Test 300 syllogism questions"
+  },
+  "disclaimer": "Eval Private Test 300 câu + gpt-4o-mini judge tự cấu hình. Khác giao thức BTC VLSP."
+}
